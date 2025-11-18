@@ -1,0 +1,85 @@
+:root {
+    --sage-green: #7a9b76;
+    --dark-green: #4a5f45;
+    --light-green: #d4e4d0;
+    --cream: #f5f5dc;
+    --text-dark: #2c2c2c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--cream);
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 3rem;
+    color: var(--dark-green);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--sage-green);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--sage-green);
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: var(--dark-green);
+    margin-bottom: 5px;
+}
+
+.resume-section {
+    margin-bottom: 50px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.resume-item {
+    margin-bottom: 30px;
+}
+
+.company {
+    color: var(--sage-green);
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: var(--light-green);
+    padding: 10px;
+    border-radius: 5px;
+    color: var(--dark-green);
+}
+
+@media (max-width: 768px) {
+    .skills-list {
+        grid-template-columns: 1fr;
+    }
+}
